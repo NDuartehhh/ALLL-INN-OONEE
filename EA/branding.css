@@ -1,0 +1,101 @@
+:root{
+  --em-bg:#070b16;              /* azul-marinho do projeto */
+  --em-grad-1:#2d38d4;
+  --em-grad-2:#4a59ff;
+  --em-card:#0b1122cc;          /* efeito glass */
+  --em-border:rgba(255,255,255,.14);
+  --em-text:#f4f6ff;
+  --em-muted:#c9cff7;
+  --em-chip:#0f1630;
+  --em-chip-bd:rgba(255,255,255,.12);
+  --em-btn:#ff2d9b;
+  --em-btn-hover:#ff4aad;
+}
+
+.br-bg{
+  min-height:100vh;
+  background:
+    radial-gradient(1200px 600px at 70% -10%, rgba(74,89,255,.20), transparent 40%),
+    radial-gradient(800px 400px at 10% -12%, rgba(61,117,255,.16), transparent 38%),
+    var(--em-bg);
+  color:var(--em-text);
+  font-family:'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  /* espaço para não ficar escondido atrás do dock */
+  padding-bottom:120px;
+}
+
+.em-wrap{
+  max-width:980px;
+  margin:48px auto 18px;
+  padding:0 24px;
+  text-align:center;
+}
+.em-brand{
+  color:#adb3e9; font-weight:700; letter-spacing:.02em;
+  margin-bottom:10px;
+}
+.em-title{
+  font-size:40px; line-height:1.15; font-weight:800;
+}
+
+.em-note{ margin-top:10px; color:#c7ccef; font-size:13px; }
+.link{ color:#b9c3ff; text-decoration:underline }
+
+/* ===== Dock inferior fixo ===== */
+.em-dock{
+  position:fixed;
+  left:256px;         /* largura da sidebar */
+  right:24px;
+  bottom:15px;        /* solicitado */
+  z-index:20;
+}
+@media (max-width:1024px){
+  .em-dock{ left:0; right:14px; }
+}
+
+/* Card do prompt (glass) */
+.em-card{
+  margin:0 auto;
+  background:var(--em-card);
+  border:1px solid var(--em-border);
+  border-radius:18px;
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  box-shadow:0 18px 40px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.10);
+  text-align:left;
+}
+.em-input-wrap{ padding:18px 22px 8px; }
+.em-input{
+  width:100%; height:56px; background:transparent;
+  border:0; outline:0; color:var(--em-text); font-size:16px; padding:0 6px;
+}
+
+/* chips e botão gerar */
+.em-toolbar{
+  display:flex; align-items:center; gap:10px;
+  padding:10px 12px 14px; border-top:1px solid var(--em-border);
+}
+.chip{
+  display:inline-flex; align-items:center; gap:8px;
+  height:36px; padding:0 12px; background:var(--em-chip);
+  color:var(--em-muted); border:1px solid var(--em-chip-bd); border-radius:999px; font-size:14px;
+}
+.chip i{ opacity:.9; }
+
+.spacer{ flex:1; }
+
+.credits{ display:inline-flex; align-items:center; gap:6px; color:#cfd4ff; font-size:14px; }
+
+.btn-primary{
+  height:36px; padding:0 16px; font-weight:700; background:var(--em-btn); color:#fff;
+  border:0; border-radius:10px; box-shadow:0 8px 18px rgba(255,45,155,.25);
+}
+.btn-primary:hover{ background:var(--em-btn-hover); }
+
+/* Responsivo */
+@media (max-width:680px){
+  .em-title{ font-size:30px }
+  .em-toolbar{ flex-wrap:wrap; }
+  .spacer{ display:none }
+  .credits{ order:3; width:100%; justify-content:flex-end; }
+}

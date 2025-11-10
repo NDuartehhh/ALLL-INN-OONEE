@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>All-in-One AI • Áudio & Fala</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="audio-fala.css">
+</head>
+
+<body class="bg-[#050609] text-white" style="font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">
+  <div class="min-h-screen grid grid-cols-[256px_1fr_340px]">
+    <!-- ===== SIDEBAR (igual ao index) ===== -->
+    <aside class="hidden md:flex flex-col bg-[#0a0d14]/95 border-r border-white/10 sticky top-0 h-screen">
+      <div class="px-4 pt-3 pb-2 flex items-center justify-between">
+        <button class="icon-btn" aria-label="Abrir menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Preferências">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M19.4 15a1.6 1.6 0 0 0 .32 1.76l.08.1a1.9 1.9 0 0 1-2.69 2.69l-.1-.08A1.6 1.6 0 0 0 15 19.4l-.1.04a1.6 1.6 0 0 0-1 1.46V21a2 2 0 0 1-4 0v-.1a1.6 1.6 0 0 0-1-1.46l-.1-.04a1.6 1.6 0 0 0-1.76-.32l-.1.08A1.9 1.9 0 1 1 4.89 4.1l.1.08A1.6 1.6 0 0 0 7 4.6l.1-.04a1.6 1.6 0 0 0 1-1.46V3a2 2 0 0 1 4 0v.1a1.6 1.6 0 0 0 1 1.46l.1.04a1.6 1.6 0 0 0 1.76.32l.1-.08A1.9 1.9 0 1 1 19.11 6l-.08.1A1.6 1.6 0 0 0 19.4 9l.04.1c.2.43.62.74 1.1.8H21a2 2 0 0 1 0 4h-.1a1.6 1.6 0 0 0-1.46 1l-.04.1Z" stroke="currentColor" stroke-width="1.2" opacity=".38"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="px-3">
+        <div class="flex items-center gap-2 surface bd rounded-xl px-3 h-10">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="text-white/70"><path d="M21 21l-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input class="flex-1 bg-transparent text-white/90 placeholder-white/55 text-sm focus:outline-none" placeholder="Buscar Ctrl+K" />
+        </div>
+      </div>
+
+      <nav class="mt-4 px-2 text-sm thin-scroll overflow-y-auto">
+        <ul class="space-y-1">
+          <li><a href="index.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">Bate-papo</a></li>
+        </ul>
+        <div class="mt-5 px-1 text-white/60 uppercase tracking-wide text-[11px]">Módulos</div>
+        <ul class="mt-2 space-y-1">
+          <li><a href="imagem.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">Imagem</a></li>
+          <li><a href="video.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">Vídeo</a></li>
+          <li><a href="audio-fala.html" class="flex items-center gap-3 px-3 py-2 rounded-xl bg-white/5">Áudio &amp; Fala</a></li>
+          <li><a href="marketing.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">Marketing</a></li>
+          <li><a href="branding.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">Branding</a></li>
+        </ul>
+        <div class="mt-5 px-1 text-white/60 uppercase tracking-wide text-[11px]">Projetos</div>
+        <ul class="mt-2 space-y-1">
+          <li><a href="#" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Novo projeto</a></li>
+          <li><a href="#" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Novo projeto</a></li>
+          <li><a href="#" class="block px-3 py-2 rounded-xl text-white/60 hover:bg-white/5">Ver todos</a></li>
+        </ul>
+        <div class="mt-auto p-3 text-right text-[12px] text-white/60">Privado</div>
+      </nav>
+
+      <div class="px-3 pb-4 flex justify-center">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3.3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 0 1 11.21 3a7 7 0 1 0 9.79 9.79Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="knob"></span>
+        </button>
+      </div>
+    </aside>
+    <!-- /SIDEBAR -->
+
+    <!-- ===== TEXTO CENTRAL ===== -->
+    <main class="tts-main">
+      <header class="tts-topbar">
+        <div class="flex items-center gap-3">
+          <img src="AI.jpg" alt="logo" class="h-9 w-9 rounded-full object-cover">
+          <div>
+            <p class="text-xs text-white/40">All-in-One AI</p>
+            <h1 class="text-sm font-semibold">Áudio &amp; Fala</h1>
+          </div>
+        </div>
+        <button class="tts-generate-btn" id="tts-generate">
+          <span>Gerar Áudio</span>
+          <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">200</span>
+        </button>
+      </header>
+
+      <section class="tts-editor-wrap">
+        <textarea class="tts-editor" placeholder="Comece a digitar aqui ou cole qualquer texto que você queira transformar em fala realista..."></textarea>
+        <div class="tts-chips">
+          <button class="chip"><i class="fa-solid fa-book-open"></i> Narre uma história</button>
+          <button class="chip"><i class="fa-solid fa-face-grin-squint"></i> Conte uma piada boba</button>
+          <button class="chip"><i class="fa-solid fa-bullhorn"></i> Grave um anúncio</button>
+          <button class="chip"><i class="fa-solid fa-language"></i> Fale em diferentes idiomas</button>
+          <button class="chip"><i class="fa-solid fa-film"></i> Dirija uma cena dramática de filme</button>
+          <button class="chip"><i class="fa-solid fa-gamepad"></i> Ouça um personagem de videogame</button>
+          <button class="chip"><i class="fa-solid fa-podcast"></i> Apresente seu podcast</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== BARRA DE PERSONALIZAÇÃO ===== -->
+    <aside class="tts-side">
+      <!-- Voz -->
+      <div class="side-block">
+        <div class="side-mini">Voz</div>
+        <button class="side-select w-full" type="button">
+          <span class="avatar-wrap">
+            <video class="avatar-video" src="Ar.mp4" autoplay muted loop playsinline></video>
+          </span>
+          <span class="side-select-label">Rachel</span>
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Modelo -->
+      <div class="side-block model-block">
+        <div class="side-mini">Modelo</div>
+
+        <div class="model-stage">
+          <!-- fundo -->
+          <div class="model-bg">
+            <video class="model-bg-video" src="vídeo.mp4" autoplay muted loop playsinline></video>
+            <span class="model-bg-sheen"></span>
+
+            <!-- linha inferior (texto + mini-card preto) -->
+            <div class="model-bg-row">
+              <div class="model-bg-note">
+                <span class="dot-sm"></span>
+                <span class="note-text">Text to Speech mais expressivo</span>
+              </div>
+              <button class="model-beta" id="try-v3" type="button">Experimente v3 (alpha)</button>
+            </div>
+          </div>
+
+          <!-- card real -->
+          <button class="model-main overlay" id="model-btn" type="button" aria-label="Selecionar modelo">
+            <span class="badge">v2</span>
+            <span class="model-name" id="model-label">Eleven Multilingual v2</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sliders -->
+      <div class="side-block">
+        <div class="side-mini">Velocidade</div>
+        <div class="range-header"><span>Mais devagar</span><span>Mais rápido</span></div>
+        <input type="range" min="0" max="100" value="55" class="range" data-default="55">
+      </div>
+
+      <div class="side-block">
+        <div class="side-mini">Estabilidade</div>
+        <div class="range-header"><span>Mais variável</span><span>Mais estável</span></div>
+        <input type="range" min="0" max="100" value="38" class="range" data-default="38">
+      </div>
+
+      <div class="side-block">
+        <div class="side-mini">Similaridade</div>
+        <div class="range-header"><span>Baixo</span><span>Alto</span></div>
+        <input type="range" min="0" max="100" value="75" class="range" data-default="75">
+      </div>
+
+      <div class="side-block">
+        <div class="side-mini">Exagero de estilo</div>
+        <div class="range-header"><span>Nenhum</span><span>Exagerado</span></div>
+        <input type="range" min="0" max="100" value="8" class="range" data-default="8">
+      </div>
+
+      <!-- linha final: toggle alinhado + botão textual de reset -->
+      <div class="side-row">
+        <label class="switch">
+          <input type="checkbox" id="boost-toggle" checked>
+          <span class="slider" aria-hidden="true"></span>
+          <span class="switch-label">Aumento de volume do alto-falante</span>
+        </label>
+
+        <button type="button" class="reset-btn" id="reset-values" title="Redefinir valores">
+          <span class="icon-circle"><i class="fa-solid fa-rotate-right"></i></span>
+          <span>Redefinir valores</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script src="audio-fala.js"></script>
+</body>
+</html>

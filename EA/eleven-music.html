@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>All-in-One AI • ElevenMusic</title>
+
+  <!-- Tailwind (já usado no projeto) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fontes / Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous"/>
+
+  <!-- Globais do projeto (mesmos do index) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Estilos desta página -->
+  <link rel="stylesheet" href="eleven-music.css">
+</head>
+
+<body class="text-white">
+  <div class="min-h-screen grid grid-cols-[256px_1fr]">
+
+    <!-- ====== SIDEBAR (código original do index, copiado) ====== -->
+    <aside class="hidden md:flex flex-col bg-side/95 backdrop-blur-sm border-r border-white/10 sticky top-0 h-screen">
+      <div class="px-4 pt-3 pb-2 flex items-center justify-between">
+        <button class="icon-btn" aria-label="menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="icon-btn" aria-label="config">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M19.4 15a1.6 1.6 0 0 0 .32 1.76l.08.1a1.9 1.9 0 0 1-2.69 2.69l-.1-.08A1.6 1.6 0 0 0 15 19.4l-.1.04a1.6 1.6 0 0 0-1 1.46V21a2 2 0 0 1-4 0v-.1a1.6 1.6 0 0 0-1-1.46l-.1-.04a1.6 1.6 0 0 0-1.76-.32l-.1.08A1.9 1.9 0 1 1 4.89 4.1l.1.08A1.6 1.6 0 0 0 7 4.6l.1-.04a1.6 1.6 0 0 0 1-1.46V3a2 2 0 0 1 4 0v.1a1.6 1.6 0 0 0 1 1.46l.1.04a1.6 1.6 0 0 0 1.76.32l.1-.08A1.9 1.9 0 1 1 19.11 6l-.08.1A1.6 1.6 0 0 0 19.4 9l.04.1c.2.43.62.74 1.1.8H21a2 2 0 0 1 0 4h-.1a1.6 1.6 0 0 0-1.46 1l-.04.1Z" stroke="currentColor" stroke-width="1.2" opacity=".38"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="px-3">
+        <div class="flex items-center gap-2 surface bd rounded-xl px-3 h-10">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="text-white/70">
+            <path d="M21 21l-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input class="flex-1 bg-transparent text-white/90 placeholder-white/55 text-sm focus:outline-none" placeholder="Buscar Ctrl+K" />
+        </div>
+      </div>
+
+      <nav class="mt-4 px-2 text-sm thin-scroll overflow-y-auto">
+        <ul class="space-y-1">
+          <li><a href="index.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            Bate-papo</a></li>
+          <li><a href="imagem.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M5 16l4-5 4 5 6-7 4 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>
+            Imagem</a></li>
+          <li><a href="video.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M10 9l5 3.5-5 3.5V9z" fill="currentColor"/></svg>
+            Vídeo</a></li>
+          <li><a href="audio-fala.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 14a3 3 0 0 0 3-3V7a3 3 0 1 0-6 0v4a3 3 0 0 0 3 3Z" stroke="currentColor" stroke-width="1.6"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Áudio & Fala</a></li>
+          <li><a href="marketing.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 10h4l7-4v12l-7-4H4v-4Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9l5-3v12l-5-3V9Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Marketing</a></li>
+          <li><a href="branding.html" class="flex items-center gap-3 px-3 py-2 rounded-xl text-white/85 hover:bg-white/5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 6H21l-4.5 4 2.5 6-6-3-6 3 2.5-6L3 9h6L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Branding</a></li>
+        </ul>
+        <div class="mt-auto p-3 text-right text-[12px] text-white/60">Privado</div>
+      </nav>
+    </aside>
+    <!-- ====== /SIDEBAR ====== -->
+
+    <!-- ====== CONTEÚDO ====== -->
+    <main class="em-bg relative overflow-x-hidden">
+      <section class="em-wrap">
+        <div class="em-brand">IIElevenMusic</div>
+        <h1 class="em-title">Comece sua jornada musical.</h1>
+
+        <!-- CARD DE PROMPT -->
+        <div class="em-card">
+          <div class="em-input-wrap">
+            <input id="prompt" class="em-input" placeholder="Descreva sua música..." maxlength="2700"/>
+          </div>
+
+          <div class="em-toolbar">
+            <button class="chip"><i class="fa-solid fa-layer-group"></i><span id="stems">2</span></button>
+            <button class="chip"><i class="fa-regular fa-clock"></i>Auto</button>
+            <button class="chip"><i class="fa-solid fa-sliders"></i>Automático</button>
+
+            <div class="spacer"></div>
+
+            <div class="credits"><i class="fa-regular fa-circle"></i><span id="remaining">2700</span></div>
+            <button id="btnGerar" class="btn-primary">Gerar</button>
+          </div>
+        </div>
+
+        <p class="em-note">
+          Para download e uso comercial amplo, faça um <a href="#" class="link">upgrade</a> para um plano pago.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="eleven-music.js"></script>
+</body>
+</html>
